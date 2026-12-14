@@ -1,15 +1,25 @@
 # E-Commerce Sales Analysis
 
-A SQL Server and Excel project for exploring the Brazilian E-Commerce Public Dataset by Olist. The SQL scripts focus on data profiling and quality checks across the marketplace's customers, orders, items, payments, reviews, products, sellers, and geolocation data. An accompanying Excel workbook is included for further analysis.
+A SQL Server and Excel project for exploring the Brazilian E-Commerce Public Dataset by Olist. The SQL scripts focus on data profiling and quality checks across the marketplace's customers, orders, items, payments, reviews, products, sellers, and geolocation data. The accompanying Excel workbook includes two sales-analysis dashboards.
 
-> This repository contains analysis queries and a workbook. It does not currently include a published Power BI dashboard or application.
+> The dashboards are delivered in Excel. This repository does not include a separate Power BI report or standalone application.
 
 ## Project Contents
 
 | Path | Description |
 | --- | --- |
 | `sql/olist_data_quality_analysis.sql` | SQL Server queries for schema discovery, completeness, duplicate detection, invalid values, order timeline checks, and basic metric exploration. |
-| `data/ecommerce_analysis_workbook.xlsx` | Excel workbook supplied with the project (`DB1` and `DB2` worksheets). |
+| `data/ecommerce_analysis_workbook.xlsx` | Excel workbook containing the `DB1` sales overview and `DB2` customer, delivery, and payments dashboards. |
+
+## Dashboard Previews
+
+### DB1: Sales Performance Overview
+
+![DB1 sales dashboard with revenue, orders, customers, order status, products, categories, and state performance](assets/dashboard-db1.png)
+
+### DB2: Customer, Delivery, and Payments
+
+![DB2 dashboard with delivery time, payment types, customer locations, and review scores](assets/dashboard-db2.png)
 
 ## Analysis Areas
 
